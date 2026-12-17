@@ -1,0 +1,84 @@
+{
+  "brand": {
+    "name": "VietCraft Global",
+    "tagline": "Nền tảng Xuất khẩu Vi mô Thủ công Mỹ nghệ Việt Nam"
+  },
+  "ribbon": {
+    "shipping": "Xuất khẩu trực tiếp từ Việt Nam tới 20 quốc gia · Minh bạch thuế DDP & DAP",
+    "timezone": "Múi giờ khách hàng",
+    "apiStatus": "API",
+    "dbConnected": "MongoDB Sẵn sàng",
+    "dbStandby": "MongoDB Chế độ dự phòng"
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "catalog": "Danh mục Xuất khẩu",
+    "campaigns": "Chiến dịch UTM",
+    "cart": "Giỏ hàng & Thuế",
+    "verify": "Xác thực Chứng từ",
+    "adminBi": "Dashboard BI"
+  },
+  "hero": {
+    "eyebrow": "Đề tài F5 · Nền tảng TMĐT Xuất khẩu vi mô xuyên biên giới (ECOM430984)",
+    "title": "Tinh hoa thủ công Việt, vươn ra thị trường toàn cầu.",
+    "subtitle": "Kết nối trực tiếp các làng nghề Bát Tràng, Hạ Thái, Vạn Phúc, Cầu Đất với người mua quốc tế kèm tỷ giá đa tiền tệ theo thời gian thực, ước tính tự động thuế HS Code & cước thể tích DIM, và chứng từ hải quan PDF ký số RSA-2048.",
+    "ctaCatalog": "Khám phá Danh mục Xuất khẩu",
+    "ctaCampaign": "Thử luồng Chiến dịch UTM",
+    "ctaAdmin": "Mở Dashboard Phân tích BI"
+  },
+  "metrics": {
+    "countries": "Quốc gia mục tiêu",
+    "currencies": "Tiền tệ hỗ trợ",
+    "categories": "Nhóm ngành HS Code",
+    "signature": "Chữ ký số Hải quan"
+  },
+  "categories": {
+    "sectionTitle": "Danh mục Ngành hàng Xuất khẩu & Biểu thuế HS Code",
+    "sectionSubtitle": "Dữ liệu chuẩn hóa từ @vietcraft/shared & Express API. Đổi loại tiền tệ phía trên để xem giá trị quy đổi ngay lập tức.",
+    "hsCode": "Mã HS",
+    "baseDuty": "Thuế cơ sở",
+    "sampleEstimate": "Lô hàng mẫu",
+    "hub": "Làng nghề gốc",
+    "browseCategory": "Xem sản phẩm"
+  },
+  "destinationPreview": {
+    "title": "Tra cứu Ngưỡng miễn thuế De Minimis & VAT theo Quốc gia",
+    "subtitle": "Chọn thị trường xuất khẩu để quan sát ngưỡng miễn thuế nhập khẩu và thuế VAT ảnh hưởng ra sao tới quyết định mua hàng.",
+    "deMinimis": "Ngưỡng miễn thuế (De Minimis)",
+    "vat": "Thuế VAT / GST nhập khẩu",
+    "zone": "Vùng cước hàng không",
+    "sla": "Cam kết giao hàng (SLA)",
+    "days": "ngày",
+    "timezone": "Múi giờ gửi Email"
+  },
+  "architecture": {
+    "title": "Kiến trúc 3 Phân hệ Chức năng",
+    "subtitle": "Monorepo MERN phân tách thành 3 nhánh phát triển độc lập theo từng miền nghiệp vụ.",
+    "backendTitle": "Backend, Dịch vụ Xuất khẩu & Bảo mật",
+    "backendDesc": "Thiết kế collection MongoDB, JWT + HttpOnly Cookie, RBAC, tính cước Actual vs DIM, thuế HS Code, thanh toán Sandbox HMAC, sinh PDF Commercial Invoice & ký số RSA-2048.",
+    "frontendTitle": "Giao diện, SEO Quốc tế & Tiếp thị số",
+    "frontendDesc": "UI/UX song ngữ VI/EN, hreflang + JSON-LD Schema, Landing Page UTM, hệ thống Email Marketing theo múi giờ địa phương, Voucher vùng và SDK ghi nhận hành vi.",
+    "analyticsTitle": "Pipeline Dữ liệu & BI Dashboard Tương tác",
+    "analyticsDesc": "Bộ dữ liệu chuẩn 72 SP, 680+ đơn (180 ngày), 12.500+ event logs; xây dựng bản đồ doanh thu thế giới ECharts, phân tích phí ship vs bỏ giỏ hàng, SLA thông quan & giám sát an toàn."
+  },
+  "pages": {
+    "scaffoldBadge": "Khung sẵn sàng",
+    "catalogTitle": "Danh mục Sản phẩm Xuất khẩu Song ngữ",
+    "catalogDesc": "Tích hợp bộ lọc đa tiêu chí (danh mục, mã HS, khoảng giá, trọng lượng) kết nối tới GET /api/v1/catalog/products.",
+    "productTitle": "Chi tiết Sản phẩm & Ước tính Thuế/Ship nhanh",
+    "productDesc": "Hiển thị thông số kỹ thuật, kích thước L×W×H, biểu thuế HS Code, JSON-LD Product Schema và đánh giá khách hàng.",
+    "cartTitle": "Giỏ hàng Xuất khẩu, Weight Bracket Optimizer & Thanh toán",
+    "cartDesc": "Tích hợp thuật toán Actual vs DIM weight, gợi ý mua thêm tận dụng nấc cước 0.5kg, DDP/DAP và cổng thanh toán Sandbox.",
+    "campaignTitle": "Trang đích Chiến dịch Quốc tế gắn tham số UTM",
+    "campaignDesc": "Các tham số UTM thực tế đã được SDK bắt từ URL và lưu vào sessionStorage để ghi nhận chuyển đổi.",
+    "verifyTitle": "Cổng Xác thực Chứng từ Hải quan Điện tử Công khai",
+    "verifyDesc": "Kết nối GET /api/v1/customs/documents/verify/:code để xác thực chữ ký SHA-256 + RSA-2048 gắn trên mã QR của Commercial Invoice và Packing List.",
+    "verifyPlaceholder": "Nhập mã xác thực chứng từ (VD: VCG-INV-2026-DEMO)",
+    "verifyAction": "Kiểm tra Chữ ký số",
+    "adminTitle": "Dashboard Phân tích BI Xuyên biên giới & An toàn Vận hành",
+    "adminSubtitle": "Phân hệ Analytics · Apache ECharts + MongoDB Aggregations với Bộ lọc động, Cross-filtering & Drill-down"
+  },
+  "footer": {
+    "copyright": "VietCraft Global · Đồ án cuối kỳ môn Thương mại điện tử (ECOM430984 - Đề tài F5) · MERN Stack"
+  }
+}

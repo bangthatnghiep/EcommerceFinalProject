@@ -1,0 +1,84 @@
+{
+  "brand": {
+    "name": "VietCraft Global",
+    "tagline": "Vietnamese Craft & Heritage Micro-Export"
+  },
+  "ribbon": {
+    "shipping": "Direct micro-export from Vietnam to 20 countries · DDP & DAP transparent duty calculation",
+    "timezone": "Local Timezone",
+    "apiStatus": "API",
+    "dbConnected": "MongoDB Online",
+    "dbStandby": "MongoDB Standby"
+  },
+  "nav": {
+    "home": "Home",
+    "catalog": "Export Catalog",
+    "campaigns": "UTM Campaigns",
+    "cart": "Cart & Duty",
+    "verify": "Verify Customs PDF",
+    "adminBi": "Admin BI"
+  },
+  "hero": {
+    "eyebrow": "Topic F5 · Cross-Border Micro-Export Platform (ECOM430984)",
+    "title": "Vietnamese heritage craft, cleared for global doorsteps.",
+    "subtitle": "Direct micro-export connecting authentic village workshops in Bát Tràng, Hạ Thái, Vạn Phúc, and Cầu Đất to international buyers with live multi-currency pricing, automated HS tariff & DIM shipping calculation, and RSA-2048 signed customs invoices.",
+    "ctaCatalog": "Explore Export Catalog",
+    "ctaCampaign": "Test UTM Campaign Flow",
+    "ctaAdmin": "Open BI Analytics Shell"
+  },
+  "metrics": {
+    "countries": "Target Countries",
+    "currencies": "Live Currencies",
+    "categories": "HS Craft Categories",
+    "signature": "Digital Customs Seal"
+  },
+  "categories": {
+    "sectionTitle": "Export Craft Categories & HS Tariff Matrix",
+    "sectionSubtitle": "Live metadata bootstrapped from @vietcraft/shared & Express API. Switch currency above to preview localized unit values.",
+    "hsCode": "HS Code",
+    "baseDuty": "Base Duty",
+    "sampleEstimate": "Sample Export Lot",
+    "hub": "Origin Hub",
+    "browseCategory": "Browse in Catalog"
+  },
+  "destinationPreview": {
+    "title": "Destination De Minimis & Tax Preview",
+    "subtitle": "Select a target market to inspect how De Minimis thresholds and VAT/GST rates shape checkout friction.",
+    "deMinimis": "De Minimis Duty-Free Threshold",
+    "vat": "Import VAT / GST",
+    "zone": "Air Freight Zone",
+    "sla": "Target Delivery SLA",
+    "days": "days",
+    "timezone": "Email Golden-Hour TZ"
+  },
+  "architecture": {
+    "title": "Modular Workstream Architecture",
+    "subtitle": "MERN workspace organized into three isolated domain branches for clean parallel development.",
+    "backendTitle": "Backend, Export Services & Security",
+    "backendDesc": "Mongoose schema architecture, JWT + HttpOnly cookies, RBAC, Actual vs DIM weight shipping, HS tariff engine, Stripe/VNPay/HMAC simulator, and RSA-2048 PDF customs documents.",
+    "frontendTitle": "Storefront UI, International SEO & Marketing",
+    "frontendDesc": "Bilingual VI/EN UX, hreflang + JSON-LD Product schema, UTM campaign landing pages, timezone-aware golden-hour email queue, regional vouchers, and event tracking SDK.",
+    "analyticsTitle": "Data Pipeline & Interactive BI Dashboard",
+    "analyticsDesc": "72 products, 680+ orders over 180 days, 12,500+ funnel & abandonment logs, ECharts World Revenue Map, Shipping-vs-Abandonment scatter, Customs SLA, and Security monitoring."
+  },
+  "pages": {
+    "scaffoldBadge": "Scaffold Ready",
+    "catalogTitle": "Bilingual Export Product Catalog",
+    "catalogDesc": "Multi-criteria catalog filtering (category, HS code, USD/EUR/JPY range, weight <= spare grams) backed by GET /api/v1/catalog/products.",
+    "productTitle": "Product Detail & Quick Customs Estimator",
+    "productDesc": "Product specifications, dimensions (L×W×H), HS Code tariff breakdown, JSON-LD Product schema, and buyer reviews.",
+    "cartTitle": "Export Cart, Weight Bracket Optimizer & Checkout",
+    "cartDesc": "Actual vs DIM weight computation, Weight Bracket Optimizer recommendations, DDP/DAP toggle, and Sandbox Payment checkout.",
+    "campaignTitle": "International UTM Campaign Landing Page",
+    "campaignDesc": "Active UTM attribution parameters captured from URL and persisted in sessionStorage for conversion tracking.",
+    "verifyTitle": "Public Digital Customs Document Verification",
+    "verifyDesc": "Connects GET /api/v1/customs/documents/verify/:code to validate SHA-256 + RSA-2048 signatures embedded in Commercial Invoice and Packing List QR codes.",
+    "verifyPlaceholder": "Enter document verify code (e.g. VCG-INV-2026-DEMO)",
+    "verifyAction": "Verify Signature",
+    "adminTitle": "Interactive Cross-Border BI & Security Dashboard",
+    "adminSubtitle": "Analytics Track · Apache ECharts + MongoDB Aggregations with Global Filter Bar, Cross-Filtering & Drill-Down"
+  },
+  "footer": {
+    "copyright": "VietCraft Global · ECOM430984 Final Project (Topic F5: Cross-border Micro-export) · MERN Stack"
+  }
+}

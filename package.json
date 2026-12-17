@@ -1,0 +1,27 @@
+{
+  "name": "vietcraft-global-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VietCraft Global — Cross-border Micro-export E-Commerce Platform (MERN Stack, Topic F5 ECOM430984)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "db:up": "docker compose up -d mongo",
+    "db:down": "docker compose down",
+    "build:shared": "npm run build -w @vietcraft/shared",
+    "build:server": "npm run build -w @vietcraft/server",
+    "build:client": "npm run build -w @vietcraft/client",
+    "build": "npm run build:shared && npm run build:server && npm run build:client",
+    "typecheck": "npm run build:shared && npm run typecheck -w @vietcraft/server && npm run typecheck -w @vietcraft/client",
+    "dev:server": "npm run build:shared && npm run dev -w @vietcraft/server",
+    "dev:client": "npm run build:shared && npm run dev -w @vietcraft/client",
+    "dev": "npm run build:shared && concurrently -n \"SERVER,CLIENT\" -c \"cyan,green\" \"npm run dev -w @vietcraft/server\" \"npm run dev -w @vietcraft/client\"",
+    "seed": "npm run build:shared && npm run seed -w @vietcraft/server"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "typescript": "^5.8.3"
+  }
+}

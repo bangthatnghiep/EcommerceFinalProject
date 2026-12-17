@@ -1,0 +1,38 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: vietcraft-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: vietcraft
+      MONGO_INITDB_ROOT_PASSWORD: vietcraft_dev_pass
+      MONGO_INITDB_DATABASE: vietcraft_global
+    volumes:
+      - vietcraft_mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "-u", "vietcraft", "-p", "vietcraft_dev_pass", "--authenticationDatabase", "admin", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mongo-express:
+    image: mongo-express:1.0.2
+    container_name: vietcraft-mongo-express
+    profiles:
+      - tools
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_ADMINUSERNAME: vietcraft
+      ME_CONFIG_MONGODB_ADMINPASSWORD: vietcraft_dev_pass
+      ME_CONFIG_MONGODB_SERVER: mongo
+      ME_CONFIG_BASICAUTH: "false"
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+volumes:
+  vietcraft_mongo_data:
