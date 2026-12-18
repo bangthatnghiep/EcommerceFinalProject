@@ -1,0 +1,1 @@
+import{Ht as e,L as t}from"./index-u25nDU8W.js";var n=e();function r({content:e,children:r}){return n.jsx(t,{content:e,placement:`above`,focusTrigger:`always`,children:r})}export{r as default};
